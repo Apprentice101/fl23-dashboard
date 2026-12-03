@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-25",
-  "updatedAt": "2026-11-25T13:45:23.338Z",
-  "exportedAt": "2026-11-25T13:48:49.829Z",
+  "dataAsOf": "2026-12-03",
+  "updatedAt": "2026-12-03T03:19:58.002Z",
+  "exportedAt": "2026-12-03T03:23:19.357Z",
   "districtCode": "FL-23",
   "data": {
     "DISTRICT": {
@@ -74,7 +74,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-15",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high",
         "notes": "Primary calendar authority for FL-23 primary (Aug 18) and general (Nov 3) deadlines."
       },
@@ -87,7 +87,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-15",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high"
       },
       "src-fl-dos-qualifying": {
@@ -2057,17 +2057,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-25-fl23-auto",
-      "startedAt": "2026-11-25T13:45:18.801Z",
-      "completedAt": "2026-11-25T13:45:23.338Z",
+      "id": "run-2026-12-03-fl23-auto",
+      "startedAt": "2026-12-03T03:19:52.958Z",
+      "completedAt": "2026-12-03T03:19:58.002Z",
       "triggerType": "scheduled",
       "sourcesChecked": 14,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-25 for FL-23. Sources checked: 14. LLM verifications: 7. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-03 for FL-23. Sources checked: 14. LLM verifications: 7. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-02T13:45:23.338Z",
+    "NEXT_REFRESH_AT": "2026-12-10T03:19:58.002Z",
     "WEEKLY_REPORT": {
       "id": "wr-fl23-2026-w25",
       "periodStart": "2026-06-15",
